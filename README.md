@@ -44,14 +44,14 @@ bash skills/flutter-launchpad/scripts/preflight.sh path/to/your_app
 ### Claude Code (plugin)
 
 ```
-/plugin marketplace add <github-user>/flutter-launchpad
+/plugin marketplace add felipecastrosales/flutter-launchpad
 /plugin install flutter-launchpad@flutter-launchpad
 ```
 
 ### Claude Code (manual)
 
 ```bash
-git clone https://github.com/<github-user>/flutter-launchpad.git
+git clone https://github.com/felipecastrosales/flutter-launchpad.git
 cp -r flutter-launchpad/skills/flutter-launchpad ~/.claude/skills/
 ```
 
