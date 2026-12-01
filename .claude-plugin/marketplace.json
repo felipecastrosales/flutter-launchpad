@@ -1,0 +1,13 @@
+{
+  "name": "flutter-launchpad",
+  "owner": {
+    "name": "Flutter Launchpad contributors"
+  },
+  "plugins": [
+    {
+      "name": "flutter-launchpad",
+      "source": "./",
+      "description": "Ship a Flutter app to the App Store and Google Play: signing, builds, store listings, privacy, testing, review and rejections."
+    }
+  ]
+}
